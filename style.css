@@ -1,0 +1,81 @@
+/* Reset default spacing and apply common font */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+/* Page background */
+body {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Form card */
+.form-card {
+    width:700px;
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 14px;
+    box-shadow: 0 15px 50px rgba(0, 0, 0, 1);
+}
+
+/* Form heading */
+.form-card h3 {
+    font-weight: 600;
+    color: #333;
+}
+
+/* Label styling */
+.form-label {
+    font-size: 1.5rem;
+    color: #555;
+}
+
+/* Input fields */
+.form-control {
+    border-radius: 8px;
+    padding: 10px 12px;
+    border: 1px solid #ccc;
+    transition: all 0.3s ease;
+}
+
+/* Input focus effect */
+.form-control:focus {
+    border-color: #667eea;
+    box-shadow: 0 0 0 0.15rem rgba(102, 126, 234, 0.25);
+}
+
+/* Error messages */
+.error {
+    color: #e63946;
+    font-size: 0.8rem;
+    margin-top: 4px;
+}
+
+/* Submit button */
+.btn-primary {
+    background: #667eea;
+    border: none;
+    border-radius: 8px;
+    padding: 10px;
+    font-size: 1rem;
+    transition: background 0.3s ease;
+}
+
+/* Button hover */
+.btn-primary:hover {
+    background: #5a67d8;
+}
+
+/* Responsive for small screens */
+@media (max-width: 480px) {
+    .form-card {
+        width: 90%;
+        padding: 20px;
+    }
+}
